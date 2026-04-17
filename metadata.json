@@ -1,0 +1,6 @@
+{
+  "name": "NeuroSnake AI Demo",
+  "description": "A dark neon glitch-art Snake game with built-in AI-generated music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
